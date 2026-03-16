@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Предзапись на лето 2026</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb orb1"></div>
+  <div class="bg-orb orb2"></div>
+  <div class="bg-grid"></div>
+
+  <main class="container">
+    <section class="hero">
+      <div class="text-panel">
+        <span class="label">Летние курсы 2026</span>
+
+        <h1>Предзапись на лето 2026: сохраним знания, приумножим возможности.</h1>
+
+        <p class="subtitle">
+          Оставьте заявку, чтобы первыми узнать о запуске летних курсов в новой образовательной вселенной.
+        </p>
+
+        <div class="chip-row">
+          <span class="chip">Без перегрузки</span>
+          <span class="chip">Мягкий вход в сентябрь</span>
+          <span class="chip">Полезное лето</span>
+        </div>
+
+        <p class="lead-text">
+          Лето — это время отдыха, но важно, чтобы за каникулы ребёнок не растерял знания и сохранил учебный ритм.
+          Наши занятия помогут спокойно и без перегрузки закрыть пробелы, укрепить навыки самостоятельной работы
+          и мягко подготовиться к возвращению в учебный процесс в сентябре.
+        </p>
+
+        <p class="benefits-title">
+          Оставьте заявку на предзапись сейчас — и в апреле вы получите:
+        </p>
+
+        <ul class="benefits">
+          <li>ранний доступ к информации о программе летних занятий и расписанию;</li>
+          <li>доступ к промо-урокам на нашей образовательной платформе;</li>
+          <li>специальные условия и дополнительные скидки для участников предзаписи.</li>
+        </ul>
+
+        <div class="cards">
+          <div class="card">
+            <div class="icon-box" aria-hidden="true">
+              <svg class="icon-star" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 3.8L13.95 8.05L18.6 8.55L15.15 11.8L16.1 16.35L12 14.05L7.9 16.35L8.85 11.8L5.4 8.55L10.05 8.05L12 3.8Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div class="card-text">
+              <h3>Ранний доступ</h3>
+              <p>Узнаете о программе и расписании раньше остальных.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="icon-box" aria-hidden="true">
+              <svg class="icon-star" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 3.8L13.95 8.05L18.6 8.55L15.15 11.8L16.1 16.35L12 14.05L7.9 16.35L8.85 11.8L5.4 8.55L10.05 8.05L12 3.8Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div class="card-text">
+              <h3>Промоуроки</h3>
+              <p>Сможете заранее увидеть, как работает платформа.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="icon-box" aria-hidden="true">
+              <svg class="icon-star" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 3.8L13.95 8.05L18.6 8.55L15.15 11.8L16.1 16.35L12 14.05L7.9 16.35L8.85 11.8L5.4 8.55L10.05 8.05L12 3.8Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div class="card-text">
+              <h3>Спецусловия</h3>
+              <p>Получите дополнительные скидки для участников предзаписи.</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="note">
+          <strong>Важно:</strong> Мы напишем вам только в апреле — без лишних сообщений.
+        </p>
+
+        <a class="button" href="#form">Записаться в предзапись</a>
+      </div>
+
+      <aside class="form-panel" id="form">
+        <div class="form-top-line"></div>
+        <h2>Форма предзаписи</h2>
+        <p class="form-text">Оставьте контакты, и мы свяжемся с вами в апреле.</p>
+
+        <form>
+          <label for="parent-name">Имя родителя</label>
+          <input id="parent-name" type="text" placeholder="Введите имя" required />
+
+          <label for="phone">Телефон</label>
+          <input id="phone" type="tel" placeholder="+7 (___) ___-__-__" required />
+
+          <label for="email">Адрес электронной почты</label>
+          <input id="email" type="email" placeholder="example@mail.com" required />
+
+          <label for="telegram">Ник в Telegram</label>
+          <input id="telegram" type="text" placeholder="@username" />
+
+          <label for="child-class">Класс ребёнка</label>
+          <select id="child-class" required>
+            <option disabled selected>Выберите класс</option>
+            <option>1 класс</option>
+            <option>2 класс</option>
+            <option>3 класс</option>
+            <option>4 класс</option>
+            <option>5 класс</option>
+            <option>6 класс</option>
+            <option>7 класс</option>
+            <option>8 класс</option>
+            <option>9 класс</option>
+            <option>10 класс</option>
+            <option>11 класс</option>
+          </select>
+
+          <button type="submit">Записаться в предзапись</button>
+        </form>
+      </aside>
+    </section>
+  </main>
+</body>
+</html>
